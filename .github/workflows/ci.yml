@@ -143,7 +143,7 @@ jobs:
         uses: dsnopek/action-download-artifact@1322f74e2dac9feed2ee76a32d9ae1ca3b4cf4e9
         if: matrix.run-tests && env.BLAZIUM_TEST_VERSION == 'blazium-dev'
         with:
-          repo: blazium-engine/blazium
+          repo: blazium-games/blazium
           branch: blazium-dev
           event: push
           workflow: linux_builds.yml
